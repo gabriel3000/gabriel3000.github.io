@@ -23,7 +23,7 @@ Pages are written as Astro components in `src/pages/`. Layouts live in `src/layo
 - `src/styles/global.scss` — entry point that imports partials
 - `src/styles/variables.scss` — design tokens; change here first when adjusting typography, colors, or spacing
 
-**Images/SVGs** live in `assets/image/`. Inline animated SVGs are embedded directly in layout HTML rather than referenced as `<img>` tags.
+**Images/SVGs** live in `public/image/`. Inline animated SVGs are embedded directly in layout HTML rather than referenced as `<img>` tags.
 
 **Deployment** is automated via `.github/workflows/astro.yml` — any push to `master` triggers a GitHub Actions build and deploy to GitHub Pages.
 

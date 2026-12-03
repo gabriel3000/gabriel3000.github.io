@@ -1,0 +1,21 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Carousel from "../component/Carousel";
+import LazyLoad from "../component/LazyLoad";
+import LogIn from "../component/LogIn";
+import Search from "../component/Search";
+---
+
+<BaseLayout title="Experiment">
+  <article class="page">
+    <header class="page-header">
+      <h1 class="page-title">Experiments</h1>
+    </header>
+    <div class="page-content">
+      <Carousel client:load />
+      <LazyLoad client:load />
+      <LogIn client:load />
+      <Search client:load />
+    </div>
+  </article>
+</BaseLayout>
